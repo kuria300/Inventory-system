@@ -1,0 +1,21 @@
+{% extends 'layout/base.html'%}
+{% load static %}
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    {% block css %}
+    <link rel="stylesheet" href="{% static 'styles/styles1.css' %}">
+    {% endblock %}
+    <title>{% block title%}Home{% endblock %}</title>
+</head>
+{% block content %}
+    <section class="body-container">
+        <div>
+            <h2>Welcome to the Inventory Management System</h2>
+        </div>
+        <p class="p1">Manage your products efficiently and effectively</p>
+        <hr>
+        <p class="p2">Use the navigation bar to add, view, update or delete products</p>
+        <button class="btn-section">View Products</button>
+    </section>
+    {% endblock %}

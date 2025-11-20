@@ -1,0 +1,15 @@
+{% extends 'layout/base.html'%}
+{% load static %}
+<heed>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    {% block css %}
+    <link rel="stylesheet" href="{% static 'styles/list.css'%}">
+     <link rel="stylesheet" href="{% static 'styles/styles1.css' %}">
+    {% endblock %}
+    <title>{% block title%}Products{% endblock %}</title>
+</heed>
+{% block content%}
+  {{form.as_p}}
+  <button class="submit">Signin</button>
+{% endblock %}

@@ -1,0 +1,92 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: 'Times New Roman', Times, serif;
+}
+.header-header{
+    background-color: rgb(42, 40, 40);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 15px;
+}
+.navbar-heading{
+    font-size: 15px;
+    
+}
+.link{
+    text-decoration: none;
+    list-style: none;
+    color: white;
+}
+.nav-container{
+    flex: 1;
+    display: flex;
+    justify-content: flex-end;
+    margin-right: 40px;
+}
+.nav-container ul{
+    list-style: none;
+    display: flex;
+    gap: 25px;
+    font-size: 16px;
+}
+.nav-container ul li a{
+    color: white;
+    text-decoration: none;
+    transition: 0.3s;
+}
+.nav-container a:hover{
+    color: rgb(74, 96, 167);
+    transform: translateX(40px);
+}
+/* section */
+
+.body-container{
+    background-color: rgba(234, 230, 230, 0.805);
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    text-align: center;
+    width: 75%;
+    height: 50vh;
+    margin: auto;
+    margin-top: 30px;
+   border-radius: 5px;
+   padding: 20px;
+}
+
+.body-container h2{
+    font-size: 50px;
+    margin: 25px 0;
+    font-weight: 300;
+}
+.p1{
+   padding: 10px 0;
+}
+.body-container hr {
+    border: none;           
+    height: 1px;             
+    background-color: rgb(148, 143, 143);  
+    margin: 20px auto;
+    width: 90%;          
+}
+.p2{
+    padding: 10px 0;
+    font-weight: 600;
+}
+.btn-section{
+    padding: 15px;
+    border-radius: 5px;
+    background-color: rgb(93, 90, 232);
+    color: white;
+    margin-top: 10px;
+    border: none;
+    transition: 0.3s;
+    
+
+}
+.btn-section:hover{
+    background-color: darkblue;
+}
